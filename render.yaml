@@ -1,0 +1,15 @@
+databases:
+  - name: shiftsync-db
+    plan: free
+
+services:
+  - type: web
+    name: shiftsync
+    runtime: docker
+    plan: free
+    healthCheckPath: /shift.html
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: shiftsync-db
+          property: connectionString
