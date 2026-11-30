@@ -1,0 +1,8 @@
+ShiftSync – SWE 432 Final Project
+
+Website URL:
+https://shiftsync-p37h.onrender.com/shift.html
+
+Demo Account:
+Email: demo@shiftsync.example
+Password: ShiftDemo123!

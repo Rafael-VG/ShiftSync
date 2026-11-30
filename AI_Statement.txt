@@ -1,0 +1,20 @@
+**AI Usage Statement – ShiftSync**
+
+Throughout the development of ShiftSync, I used AI as a supporting resource for brainstorming design, programming assistance, debugging, and understanding technical concepts.
+
+The project idea originated from my experience as a Shift Supervisor at Starbucks. I wanted to develop an application that addressed real-world scheduling challenges, including employee availability, staffing shortages, role qualifications, and distributing working hours.
+
+I determined the application's features, functionality, and scheduling requirements. Throughout development, I worked through each component individually, integrated the frontend and backend, configured the PostgreSQL database, and tested the application's functionality.
+
+I used ChatGPT to assist with:
+
+- Organizing the application structure and database relationships.
+- Generating, refining, and explaining portions of the code.
+- Developing the PHP scheduling and JavaScript analytics algorithm.
+- Identifying and resolving programming errors.
+- Creating realistic demonstration data based on scheduling requirements.
+- Configuring Docker and troubleshooting deployment on Render.
+
+I actively participated in the development process by reviewing code, requesting modifications, making implementation decisions, troubleshooting errors, and testing individual features. I also configured the local development environment, managed the GitHub repository, deployed the application to Render, and verified that the deployed application produced the expected scheduling and analytics results.
+
+AI provided substantial programming assistance and served as a learning resource throughout development. My involvement focused on directing the project's functionality, integrating its components, understanding the implementation, and ensuring the completed application met the project requirements.
